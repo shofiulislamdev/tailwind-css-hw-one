@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind css hw one</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style type="text/tailwindcss">
+        @theme {
+        --color-shofiul: #FFFF00;
+        --color-baig: #7CFC00;
+      }
+    </style>
+</head>
+
+<body>
+
+    <div class="max-w-[1320px] mx-auto">
+
+        <div class="flex justify-between pt-[10px] pb-[10px] items-center">
+            <div><img class="h-[50px] w-[100px]" src="images/logo.png" alt="#logo"></div>
+
+            <div>
+                <ul class="flex">
+                    <li class="ml-[60px] hover:text-red-500 font-bold cursor-pointer">Home</li>
+                    <li class="ml-[60px] hover:text-red-500 font-bold cursor-pointer">Contact</li>
+                    <li class="ml-[60px] hover:text-red-500 font-bold cursor-pointer">Review</li>
+                    <li class="ml-[60px] hover:text-red-500 font-bold cursor-pointer">Compare</li>
+                    <li class="ml-[60px] hover:text-red-500 font-bold cursor-pointer">Others</li>
+                </ul>
+            </div>
+
+        </div>
+
+
+
+    </div>
+
+    <div
+        class="bg-[url('./images/banner.png')] bg-cover bg-center bg-no-repeat h-screen w-full relative after:absolute after:content[''] after:top-[0px] after:left-[0px] after:bg-red-500/40 after:w-full after:h-screen z-0">
+
+        <p class="text-shofiul text-center pt-[50px] relative z-1 hover:text-baig cursor-pointer">Md. Shofiul Islam</p>
+        <p class="text-shofiul text-center mt-[50px] relative z-1 hover:text-baig cursor-pointer">Lorem ipsum dolor sit amet
+            consectetur adipisicing elit. <br> Ducimus molestias dolorum vel. Nam nesciunt ipsum totam illo quis nulla
+            similique, <br> quod vel tenetur a ducimus maiores, expedita alias praesentium temporibus.</p>
+
+    </div>
+
+
+
+</body>
+
+</html>
